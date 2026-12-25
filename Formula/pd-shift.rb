@@ -5,12 +5,12 @@
 class PdShift < Formula
   desc "A CLI tool for managing PagerDuty on-call shifts"
   homepage "https://github.com/abicky/pd-shift"
-  version "0.2.0"
+  version "0.2.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/abicky/pd-shift/releases/download/v0.2.0/pd-shift_darwin_amd64.tar.gz"
-      sha256 "b7a639c4d060dda70734ff0ecd18a85fbcfb9b54aee85acdd221dcb719f28045"
+      url "https://github.com/abicky/pd-shift/releases/download/v0.2.1/pd-shift_darwin_amd64.tar.gz"
+      sha256 "fdb07d69a884bc6b4f7f9bbf7905e7beba9d76f56c2800ab7fabb85774f25059"
 
       define_method(:install) do
         bin.install "pd-shift"
@@ -18,8 +18,8 @@ class PdShift < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/abicky/pd-shift/releases/download/v0.2.0/pd-shift_darwin_arm64.tar.gz"
-      sha256 "fc28b5b1be788e2f20914652cd0d57d6447b7b0279f5c7b923ff86187f9e4a00"
+      url "https://github.com/abicky/pd-shift/releases/download/v0.2.1/pd-shift_darwin_arm64.tar.gz"
+      sha256 "8b61e17ea2a35e8d3c82702df8aee77eab62e7658a2befe1a2a60372d6dec181"
 
       define_method(:install) do
         bin.install "pd-shift"
@@ -30,16 +30,16 @@ class PdShift < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/abicky/pd-shift/releases/download/v0.2.0/pd-shift_linux_amd64.tar.gz"
-      sha256 "86f8becf3dcef9885c6f82155eb5e3346e580f7a1fcc7b030c60b070a66ef3d8"
+      url "https://github.com/abicky/pd-shift/releases/download/v0.2.1/pd-shift_linux_amd64.tar.gz"
+      sha256 "0705a2b36f12c4d8e6b51313553e763453d096bb48991fc94e824d2a30e9c874"
       define_method(:install) do
         bin.install "pd-shift"
         generate_completions_from_executable(bin/"pd-shift", "completion")
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/abicky/pd-shift/releases/download/v0.2.0/pd-shift_linux_arm64.tar.gz"
-      sha256 "cb3bece14196191eff06de0ea8aeff449b0cb2c0a9c0a2c058a76bbebc1ae7bd"
+      url "https://github.com/abicky/pd-shift/releases/download/v0.2.1/pd-shift_linux_arm64.tar.gz"
+      sha256 "334f4d406f91358ff4760d247637c4c95cbf98244ad5f74b24770039ca42a803"
       define_method(:install) do
         bin.install "pd-shift"
         generate_completions_from_executable(bin/"pd-shift", "completion")
